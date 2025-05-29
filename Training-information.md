@@ -34,7 +34,7 @@ Dive deep into advanced features, troubleshooting workflows, and community-drive
 
 We look forward to seeing you online and helping you make the most of ArcNLET-Py.
 
-
+---
 
 ## ☑ ArcNLET-Py New User and Advanced Users' Virtual Office Hours (Febrary 2025) — Successfully Completed
 In Febrary 21, 2025, we have hosted the ArcNLET-Py Virtual Office Hours, organized into two sessions to support both new and advanced users. Please review the details for each session below and register using the corresponding link.
