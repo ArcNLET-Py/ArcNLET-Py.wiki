@@ -2,14 +2,14 @@
 In Febrary 21, 2025, we have hosted the ArcNLET-Py Virtual Office Hours, organized into two sessions to support both new and advanced users. Please review the details for each session below and register using the corresponding link.
 
 ArcNLET-Py New Users' Virtual Office Hours 📚
-•	Date & Time:
-📅 Feb 21, 2025 at 09:00 AM Eastern Time (US and Canada)
-•	Meeting ID:
-921 9502 8553
-•	Alternative Hosts:
-o	Ming Ye ([mye@fsu.edu](mailto:mye@fsu.edu))
-o	Wei Mao ([wm23a@fsu.edu](mailto:wm23a@fsu.edu))
-•	Registration Link:
+- Date & Time:
+    📅 Feb 21, 2025 at 09:00 AM Eastern Time (US and Canada)
+- Meeting ID:
+  921 9502 8553
+- Alternative Hosts:
+  * Ming Ye ([mye@fsu.edu](mailto:mye@fsu.edu))
+  * Wei Mao ([wm23a@fsu.edu](mailto:wm23a@fsu.edu))
+- Registration Link:
 [👉 Register Here for New Users' Session](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffsu.zoom.us%2Fmeeting%2Fregister%2Foax0CjTtQemNItNDQWpFcg&data=05%7C02%7Cwm23a%40fsu.edu%7C330f09c1409c42890d5508dd510952c5%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638755822660345192%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=wn%2FI9KIKmXKsO4zS5ooJ2QyrQDjKdeF4j4n%2BQj5bYtY%3D&reserved=0)
 Or copy and paste this URL into your browser:
 [https://fsu.zoom.us/meeting/register/oax0CjTtQemNItNDQWpFcg](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffsu.zoom.us%2Fmeeting%2Fregister%2Foax0CjTtQemNItNDQWpFcg&data=05%7C02%7Cwm23a%40fsu.edu%7C330f09c1409c42890d5508dd510952c5%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638755822660378078%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=uYdhiyX9f9C7kXTafP9iQkURQi0MwucpqgMnGBc22no%3D&reserved=0)
