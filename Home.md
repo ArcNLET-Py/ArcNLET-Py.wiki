@@ -1,4 +1,4 @@
-## ☐ ArcNLET-Py New User and Advanced Users' Virtual Office Hours (June 27, 2025) — Coming
+## ☐ ArcNLET-Py New User and Advanced Users' Virtual Office Hours (June 27, 2025) — Coming soon
 
 We’re pleased to announce our next ArcNLET-Py Virtual Office Hours on Friday, June 27, 2025. No registration is required; simply click the meeting link at the scheduled time to join. Please choose the session that best fits your experience level:
 
