@@ -54,10 +54,10 @@ We are excited to announce our upcoming virtual office hours on March 28, 2025. 
 
 - 🔧 Additional Resources:
 To further support your learning and application of ArcNLET Py, we have recently added several training videos addressing common questions from previous sessions. These include:
-  * Tips for Groundwater Table Smoothing
-  * Guide for Obtaining Soil Data with the Preprocessing Module
-  * Guide for Postprocessing in the Transport Module
-  * And many more…
+  * Tips for Groundwater Table Smoothing 🚰
+  * Guide for Obtaining Soil Data with the Preprocessing Module 🌱
+  * Guide for Postprocessing in the Transport Module 🚚
+  * And many more… 🎥
 
 For more tutorials and hands-on guides, please check out our:
 
