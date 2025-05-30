@@ -36,6 +36,38 @@ We look forward to seeing you online and helping you make the most of ArcNLET-Py
 
 ---
 
+## ☑ ArcNLET-Py Virtual Office Hours (March 28, 2025) — Successfully Completed
+
+We are excited to announce our upcoming virtual office hours on March 28, 2025. Below, I've included the invitations for both New Users and Advanced Users sessions. We encourage everyone to join the session that best suits their experience level.
+
+- 🆕 ArcNLET Py New Users’ Virtual Office Hours
+
+  * Time: Mar 28, 2025, 09:00 - 10:00 AM Eastern Time (US and Canada)
+  * Join Zoom Meeting: [https://fsu.zoom.us/j/91633438379](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffsu.zoom.us%2Fj%2F91633438379&data=05%7C02%7Cwm23a%40fsu.edu%7Cbbd0912e57e749168e3f08dd600bce83%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638772326003636045%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=g827qXTncCmM4mr4OQo99rqkSIgKmgbNoulklIpi8Tc%3D&reserved=0)
+  * Meeting ID: 916 3343 8379
+- 👨‍💻 ArcNLET Py Advanced Users’ Virtual Office Hours
+  * Time: Mar 28, 2025, 10:30 - 11:30 AM Eastern Time (US and Canada)
+  * Join Zoom Meeting: [https://fsu.zoom.us/j/93615935672](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffsu.zoom.us%2Fj%2F93615935672&data=05%7C02%7Cwm23a%40fsu.edu%7Cbbd0912e57e749168e3f08dd600bce83%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638772326003664017%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=6MlWQkDjmSodzGEhYHUhe1rnWDIzKv92qbrujzo1ojw%3D&reserved=0)
+  * Meeting ID: 936 1593 5672
+  * Guest Lecture by Misha Plis 🎤
+  * Continuing Education Credit 🏅
+
+- 🔧 Additional Resources:
+To further support your learning and application of ArcNLET Py, we have recently added several training videos addressing common questions from previous sessions. These include:
+  * Tips for Groundwater Table Smoothing
+  * Guide for Obtaining Soil Data with the Preprocessing Module
+  * Guide for Postprocessing in the Transport Module
+  * And many more…
+
+For more tutorials and hands-on guides, please check out our:
+
+* GitHub Repository: [https://github.com/ArcNLET-Py/ArcNLET-Py](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FArcNLET-Py%2FArcNLET-Py&data=05%7C02%7Cwm23a%40fsu.edu%7Cbbd0912e57e749168e3f08dd600bce83%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638772326003674795%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=K3xb017F%2Fb8olfHsEbiYRStpPoj7ky%2FdqLqK%2B%2F6nhrs%3D&reserved=0)
+* YouTube Channel: [https://www.youtube.com/@ArcNLET](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.youtube.com%2F%40ArcNLET&data=05%7C02%7Cwm23a%40fsu.edu%7Cbbd0912e57e749168e3f08dd600bce83%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638772326003685544%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ToQ7cZ7HTQZ%2FwY8JwEHDDwm126ZTVTt7enkbGkkuW6s%3D&reserved=0)
+
+We look forward to your participation and hope these sessions and the resource library will help you get the most out of ArcNLET Py. Please do not hesitate to contact us with any questions or need further assistance.
+
+---
+
 ## ☑ ArcNLET-Py New User and Advanced Users' Virtual Office Hours (Febrary 2025) — Successfully Completed
 In Febrary 21, 2025, we have hosted the ArcNLET-Py Virtual Office Hours, organized into two sessions to support both new and advanced users. Please review the details for each session below and register using the corresponding link.
 
