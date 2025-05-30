@@ -20,6 +20,7 @@ For live demos, best-practice tips, and a friendly Q&A, bring your questions abo
 - When: Friday, June 27, 2025, at 10:30 AM Eastern Time (US & Canada)
 - Alternative Hosts:
   * Ming Ye ([mye@fsu.edu](mailto:mye@fsu.edu))
+  * Michael Core ([mcore@fsu.edu](mailto:mcore@fsu.edu))
   * Wei Mao ([wm23a@fsu.edu](mailto:wm23a@fsu.edu))
 
 - Join Zoom Meeting:
@@ -80,6 +81,7 @@ In Febrary 21, 2025, we have hosted the ArcNLET-Py Virtual Office Hours, organiz
   921 9502 8553
 - Alternative Hosts:
   * Ming Ye ([mye@fsu.edu](mailto:mye@fsu.edu))
+  * Michael Core ([mcore@fsu.edu](mailto:mcore@fsu.edu))
   * Wei Mao ([wm23a@fsu.edu](mailto:wm23a@fsu.edu))
 - Registration Link:
 [👉 Register Here for New Users' Session](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffsu.zoom.us%2Fmeeting%2Fregister%2Foax0CjTtQemNItNDQWpFcg&data=05%7C02%7Cwm23a%40fsu.edu%7C330f09c1409c42890d5508dd510952c5%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638755822660345192%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=wn%2FI9KIKmXKsO4zS5ooJ2QyrQDjKdeF4j4n%2BQj5bYtY%3D&reserved=0)
@@ -91,6 +93,7 @@ In Febrary 21, 2025, we have hosted the ArcNLET-Py Virtual Office Hours, organiz
   944 0646 9089
 - Alternative Hosts:
   * Ming Ye ([mye@fsu.edu](mailto:mye@fsu.edu))
+  * Michael Core ([mcore@fsu.edu](mailto:mcore@fsu.edu))
   * Wei Mao ([wm23a@fsu.edu](mailto:wm23a@fsu.edu))
 - Registration Link:
 [👉 Register Here for Advanced Users' Session](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffsu.zoom.us%2Fmeeting%2Fregister%2FmL6upqBGTGConH3KPTaoMQ&data=05%7C02%7Cwm23a%40fsu.edu%7C330f09c1409c42890d5508dd510952c5%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638755822660397097%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=LSh2tyWXRihC27Nwat5vKjoDWs658g4AGz5K1AnqPFI%3D&reserved=0)
