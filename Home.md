@@ -6,6 +6,7 @@ We’re pleased to announce our next ArcNLET-Py Virtual Office Hours on Friday, 
 - When: Friday, June 27, 2025, at 09:00 AM Eastern Time (US & Canada)
 - Alternative Hosts:
   * Ming Ye ([mye@fsu.edu](mailto:mye@fsu.edu))
+  * Michael Core ([mcore@fsu.edu](mailto:mcore@fsu.edu))
   * Wei Mao ([wm23a@fsu.edu](mailto:wm23a@fsu.edu))
 
 - Join Zoom Meeting:
