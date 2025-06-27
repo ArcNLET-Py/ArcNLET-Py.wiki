@@ -12,6 +12,12 @@ We’re pleased to announce our next ArcNLET-Py Virtual Office Hours on Friday, 
 - Join Zoom Meeting:
 [https://fsu.zoom.us/j/93223913556](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffsu.zoom.us%2Fj%2F93223913556&data=05%7C02%7Cwm23a%40fsu.edu%7C9c4cfeb3c58444abfde808dd9ed0be85%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638841341572606762%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=X4F%2FndgViWjOsartXptIe1ibb0sxBi7SmFnklrAY3I4%3D&reserved=0)
 
+- The new link (Just in case):
+[https://fsu.zoom.us/j/93165439737](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffsu.zoom.us%2Fj%2F93165439737&data=05%7C02%7Cwm23a%40fsu.edu%7Cb3a03d16d6d842dbaaa508ddb585771c%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638866307009433146%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=rG3qR1nMX%2BsOFbYQCM8S2o0XUGgCeCh0espge7wSvv8%3D&reserved=0)
+ 
+[https://teams.microsoft.com/l/meetup-join/19%3ameeting_M2ZiODM4MWUtNDU2MS00NDYyLWFmZjEtZDZmMTlhZGFjYWQx%40thread.v2/0?context=%7b%22Tid%22%3a%22a36450eb-db06-42a7-8d1b-026719f701e3%22%2c%22Oid%22%3a%22e1c2b632-e6ed-4f53-a45a-b353befa9e56%22%7d](https://nam04.safelinks.protection.outlook.com/ap/t-59584e83/?url=https%3A%2F%2Fteams.microsoft.com%2Fl%2Fmeetup-join%2F19%253ameeting_M2ZiODM4MWUtNDU2MS00NDYyLWFmZjEtZDZmMTlhZGFjYWQx%2540thread.v2%2F0%3Fcontext%3D%257b%2522Tid%2522%253a%2522a36450eb-db06-42a7-8d1b-026719f701e3%2522%252c%2522Oid%2522%253a%2522e1c2b632-e6ed-4f53-a45a-b353befa9e56%2522%257d&data=05%7C02%7Cwm23a%40fsu.edu%7Cb3a03d16d6d842dbaaa508ddb585771c%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638866307009443551%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BQnm0lZA8gwb5cpU00C16ydwrjnwJJty8DSkqodJIhE%3D&reserved=0)
+
+
 - Meeting ID: 932 2391 3556
 
 For live demos, best-practice tips, and a friendly Q&A, bring your questions about getting started with ArcNLET-Py!
