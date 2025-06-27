@@ -33,6 +33,12 @@ For live demos, best-practice tips, and a friendly Q&A, bring your questions abo
  
 - Meeting ID: 950 1215 5923
 
+
+- The new Meeting link (Just in case when the old link is unavailable):
+[https://fsu.zoom.us/j/93165439737](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffsu.zoom.us%2Fj%2F93165439737&data=05%7C02%7Cwm23a%40fsu.edu%7Cb3a03d16d6d842dbaaa508ddb585771c%7Ca36450ebdb0642a78d1b026719f701e3%7C0%7C0%7C638866307009433146%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=rG3qR1nMX%2BsOFbYQCM8S2o0XUGgCeCh0espge7wSvv8%3D&reserved=0)
+
+
+
 Dive deep into advanced features, troubleshooting workflows, and community-driven tips. Bring your toughest ArcNLET-Py challenges and share solutions!
 
 ### 📖 Additional Resources
